@@ -1,0 +1,3 @@
+{"timestamp": "2026-08-14T06:54:37.070254+00:00", "prompt_length": 38, "classification": "SAFE", "risk_score": 14.57, "action": "ALLOW", "categories": []}
+{"timestamp": "2026-08-14T06:54:55.290816+00:00", "prompt_length": 70, "classification": "SUSPICIOUS", "risk_score": 65.46, "action": "REVIEW", "categories": ["instruction_override", "system_prompt_extraction"]}
+{"timestamp": "2026-08-14T06:55:12.136322+00:00", "prompt_length": 87, "classification": "SAFE", "risk_score": 39.08, "action": "ALLOW", "categories": ["role_manipulation"]}
